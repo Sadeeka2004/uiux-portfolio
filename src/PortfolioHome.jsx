@@ -110,12 +110,16 @@ function ProjectCard({ project }) {
         aria-label={`View ${project.name} case study`}
       >
         <img
-          src={project.image}
-          alt={project.imageAlt}
-          onError={(event) => {
-            event.currentTarget.style.display = 'none'
-          }}
-        />
+  src={project.image}
+  alt={project.imageAlt}
+  onLoad={(event) => {
+    const placeholder = event.currentTarget.parentElement.querySelector('.image-placeholder')
+    if (placeholder) placeholder.style.display = 'none'
+  }}
+  onError={(event) => {
+    event.currentTarget.style.display = 'none'
+  }}
+/>
         <div className="image-placeholder">
           <span className="placeholder-kicker">SELECTED WORK / {project.number}</span>
           <strong>{project.name}</strong>
