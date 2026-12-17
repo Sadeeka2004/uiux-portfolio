@@ -24,7 +24,7 @@ export default function CaseStudyLayout({ project, children }) {
 
       <footer className="case-study-footer">
         <Link to="/" className="case-study-footer-brand">
-          Sadeeka.
+          Pathima Sadeeka
         </Link>
 
         <p>

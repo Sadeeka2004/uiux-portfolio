@@ -9,7 +9,8 @@ const caseStudies = {
     summary:
       "A personal finance management app concept designed to help young adults track their money, manage budgets and build healthier financial habits.",
 
-    role: "UI/UX Designer",
+    role: "UI/UX Designer · Individual concept",
+    contribution: "I independently shaped the Finora concept, defined its intended audience and core scope, organised the information architecture, created low-fidelity wireframes, designed 12 high-fidelity mobile screens, established reusable UI foundations and built the clickable Figma prototype.",
     platform: "Android & iOS concept",
     tools: "Figma",
     projectType: "Self-initiated concept",
@@ -27,7 +28,7 @@ const caseStudies = {
       "Finora is a personal finance management mobile app concept created to make everyday money management easier and more understandable for young adults in Sri Lanka. The concept focuses on simple expense tracking, budgeting, savings goals and clear financial summaries.",
 
     challenge:
-      "Young adults may find it difficult to keep track of daily spending, understand where their money goes and maintain consistent saving habits. Financial information can feel overwhelming when it is spread across different places or presented without a clear structure.",
+      "Design hypothesis (not a finding from formal user research): young adults may find it difficult to keep track of daily spending, understand where their money goes and maintain consistent saving habits. Finora explores whether a clearer, more organised interface could make these everyday tasks easier to manage.",
 
     goal:
       "Design a simple and approachable mobile experience that helps users record transactions, understand spending patterns, manage budgets and monitor savings goals from one place.",
@@ -223,6 +224,7 @@ const caseStudies = {
       "An individually developed, location-based tourist day-visit planner that helps visitors discover attractions and organise day trips around the Kegalle area.",
 
     role: "Individual Full-Stack Developer",
+    contribution: "I completed the project individually, including requirements analysis, stakeholder interviews, SRS documentation, system design, frontend and backend implementation, database integration, manual testing and final presentation. Four assigned peers participated as stakeholders, not as developers.",
     platform: "Web application",
     tools:
       "React.js, Vite, Tailwind CSS, Node.js, Express.js, MongoDB Atlas, Mongoose, Leaflet and OpenStreetMap",
@@ -507,7 +509,8 @@ const caseStudies = {
     summary:
       "A self-initiated café website concept designed and developed to present a café brand through an engaging, multi-section landing page.",
 
-    role: "Web Designer & Developer",
+    role: "Web Designer & Developer · Individual project",
+    contribution: "I independently developed the café website concept, organised the page content, created the visual layout and styling, and implemented the frontend using HTML, CSS and JavaScript.",
     platform: "Website",
     tools: "HTML, CSS and JavaScript",
     projectType: "Self-Initiated Concept Project",

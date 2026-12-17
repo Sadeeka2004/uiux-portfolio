@@ -130,7 +130,7 @@ function CaseStudy({ project }) {
               <h3>About the project</h3>
               <p>{project.overview}</p>
 
-              <h3>The challenge</h3>
+              <h3>{isFinora ? "Design hypothesis" : "The challenge"}</h3>
               <p>{project.challenge}</p>
 
               <h3>The goal</h3>
@@ -148,6 +148,13 @@ function CaseStudy({ project }) {
               />
             )}
           </div>
+
+          {!isDayTrace && project.contribution && (
+            <div className="cs-individual-note">
+              <span>MY CONTRIBUTION</span>
+              <p>{project.contribution}</p>
+            </div>
+          )}
 
           {isDayTrace && (
             <div className="cs-individual-note">
